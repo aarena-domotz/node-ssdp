@@ -8,11 +8,10 @@
     "device",
     "upnp"
   ],
-  "version": "2.9.1",
+  "version": "2.10.0",
   "author": "Ilya Shaisultanov <ilya.shaisultanov@gmail.com>",
   "dependencies": {
-    "debug": "^2.2.0",
-    "ip": "^1.0.1"
+    "debug": "^2.2.0"
   },
   "repository": {
     "type": "git",
